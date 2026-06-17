@@ -1,97 +1,132 @@
 # Bus Ticket Booking System
 
-A full-stack bus ticket booking application built with Spring Boot for the backend and React with Vite for the frontend.
+A polished full-stack bus ticket booking platform built with Spring Boot for the backend and React + Vite for the frontend.
 
-## Repository structure
+![Bus Ticket Booking System Screenshot](bus_ticket_booking_system_frontend/bus_ticket_booking_system/src/assets/hero.png)
 
-- `bus_ticket_booking_system/` - legacy or separate backend directory (not currently the main root app)
-- `bus_ticket_booking_system_frontend/bus_ticket_booking_system/` - main application folder containing both backend and frontend source code
-  - `src/main/java/` - Spring Boot backend Java sources
-  - `src/main/resources/` - backend application resources and configuration
-  - `src/` - React frontend source files
+## 🚀 Project Overview
+
+This project enables users to:
+
+- search and book bus rides
+- select seats and pay securely
+- view booking history and ticket details
+- manage users and admin functions
+
+The backend is powered by Spring Boot with JWT security, and the frontend is built with React and Vite.
+
+## ✨ Features
+
+- Bus search and filtering
+- Seat selection grid
+- User authentication and registration
+- Admin dashboard for bus and booking management
+- PDF ticket generation and download
+- Responsive React UI
+
+## 🧱 Technology Stack
+
+- Java + Spring Boot
+- Maven build system
+- React
+- Vite
+- JWT authentication
+- REST API backend
+- CSS for styling
+
+## 📁 Repository Structure
+
+- `bus_ticket_booking_system/` - additional backend folder (not currently used as main root)
+- `bus_ticket_booking_system_frontend/bus_ticket_booking_system/` - main application directory
+  - `src/main/java/` - Spring Boot backend source code
+  - `src/main/resources/` - backend configuration files
+  - `src/` - React frontend source code
   - `public/` - frontend static assets
-  - `target/` - generated build output for Maven
-  - `pom.xml` - Maven build configuration
-  - `package.json` - npm package configuration for frontend dependencies
+  - `target/` - generated Maven build output
+  - `pom.xml` - Maven configuration
+  - `package.json` - frontend dependency configuration
 
-## Prerequisites
+## ✅ Prerequisites
 
-- Java JDK 17+ installed
-- Maven installed, or use the bundled Maven wrapper (`mvnw` / `mvnw.cmd`)
-- Node.js 16+ installed
+- Java JDK 17 or newer
+- Maven installed, or use the bundled wrapper (`mvnw` / `mvnw.cmd`)
+- Node.js 16 or newer
 - npm installed
 
-## Backend setup and run
+## 🛠️ Setup Instructions
 
-1. Open a terminal in:
-   `bus_ticket_booking_system_frontend/bus_ticket_booking_system`
+### 1. Backend
 
-2. Build the backend and run the Spring Boot application:
+Open a terminal at:
+
+```powershell
+bus_ticket_booking_system_frontend/bus_ticket_booking_system
+```
+
+Build and run the backend:
 
 ```powershell
 ./mvnw clean package
 ./mvnw spring-boot:run
 ```
 
-If you already have Maven installed:
+If Maven is installed globally:
 
 ```powershell
 mvn clean package
 mvn spring-boot:run
 ```
 
-3. The backend should start on `http://localhost:8080` by default.
+The backend will usually start at:
 
-## Frontend setup and run
+```text
+http://localhost:8080
+```
 
-1. Open a terminal in:
-   `bus_ticket_booking_system_frontend/bus_ticket_booking_system`
+### 2. Frontend
 
-2. Install frontend dependencies:
+In the same directory, install dependencies and start the frontend:
 
 ```powershell
 npm install
-```
-
-3. Start the Vite development server:
-
-```powershell
 npm run dev
 ```
 
-4. Open the URL shown in the terminal (usually `http://localhost:5173`).
+Open the displayed URL in your browser (commonly `http://localhost:5173`).
 
-## Common workflows
+## 🔄 Running Both Together
 
-### Run backend and frontend together
+1. Start the backend first with Maven.
+2. Start the frontend with `npm run dev`.
+3. Use the frontend UI to access the backend services.
 
-- Start the backend first using Maven.
-- Then start the frontend with `npm run dev`.
-- Use the frontend app in the browser to interact with the backend APIs.
+## 📦 Build and Clean
 
-### Build for production
+Build backend:
 
-The project currently does not include a separate production build flow for the frontend and backend together. The main build is managed through Maven.
+```powershell
+./mvnw clean package
+```
 
-### Clean build artifacts
+Clean Maven build artifacts:
 
 ```powershell
 ./mvnw clean
 ```
 
-## Useful commands
+## 💡 Useful Commands
 
 - `npm install` - install frontend dependencies
-- `npm run dev` - start frontend development server
-- `./mvnw clean package` - build backend and package the application
-- `./mvnw spring-boot:run` - run Spring Boot backend
+- `npm run dev` - start frontend dev server
+- `./mvnw clean package` - build backend
+- `./mvnw spring-boot:run` - run backend locally
+- `./mvnw clean` - remove build artifacts
 
-## Notes
+## 📝 Notes
 
-- The backend is implemented in Spring Boot and uses JWT security, repositories, and services.
-- The frontend is a React application using Vite.
-- The repository contains generated Maven `target/` files. You can remove them by running `./mvnw clean`.
+- The repository contains generated Maven `target/` files. To remove them, run `./mvnw clean`.
+- The frontend and backend are colocated under `bus_ticket_booking_system_frontend/bus_ticket_booking_system/`.
 
-## License
+## 📌 License
 
 Add your preferred license information here.
